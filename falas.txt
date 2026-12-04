@@ -1,0 +1,223 @@
+# ============================================================
+#  FALAS DOS EMOJIS  (edite à vontade!)
+#  - O emoji fala UMA vez, quando você abre o app. Não fala mais sozinho.
+#  - Cada linha é uma fala. Linhas começando com # são comentários.
+#  - [nome] muda de seção. A fala só aparece quando o humor combina.
+#  - Pode usar {pendente} (quanto falta pagar no mês), {total} (total do mês) e {nome} (nome da pessoa).
+#  - Seções de saudação: [bomdia] [boatarde] [boanoite] [madrugada]. Festas: [natal] [halloween] [anonovo] [carnaval] [pascoa] [junina].
+#  - Seções por personagem (só falam quando aquele emoji está em uso): [classico] [gato] [cachorro] [sapo] [galinha] [moai]
+#    [coco] [fantasma] [esqueleto] [et] [abobora] [bebe] [noel] [lua] [robo]. Pode adicionar quantas linhas quiser em cada uma.
+#
+#  COMO MUDAR SEM ATUALIZAR O APP: edite o arquivo falas.txt no repositório do SITE do app (minhas-dividas-privacidade).
+#  O app baixa o arquivo sozinho toda vez que é aberto, ANTES de o emoji falar (a mudança vale já na próxima abertura).
+#  O arquivo que vem dentro do app (este mesmo texto, em app/src/main/assets) fica só como reserva, para quando estiver sem internet.
+# ============================================================
+
+# Aparecem em qualquer humor
+[geral]
+Respira fundo: uma dívida de cada vez! 💪
+Organizar já é metade da solução.
+Pagar em dia é presente pro seu eu do futuro 🎁
+Conta anotada é conta sob controle.
+Devagar e sempre a lista vai diminuindo 🐢
+Você está no comando do seu dinheiro!
+Já conferiu os vencimentos de hoje?
+Assista um anúncio 🎬 na Loja, ganhe moedas 🪙 e gaste em emojis novos 🛍️!
+Que tal trocar de tema na Loja? 🎨
+
+# ---------------- SAUDAÇÕES (por horário) ----------------
+# {nome} vira o nome da pessoa (configurado em Configurações). Se não houver nome, ele some da frase.
+[bomdia]
+Bom dia, {nome}! ☀️ Bora ver as contas de hoje?
+Bom dia, {nome}! Café tomado? ☕ Vamos organizar o dia.
+Bom diaaa, {nome}! Hoje o orçamento está sob controle 💪
+Acordou cedo, {nome}? Já dá uma olhada nos vencimentos 👀
+Bom dia! Que hoje seja de contas em dia 🌞
+Bom dia, {nome}! Começar o dia organizado rende mais 😉
+
+[boatarde]
+Boa tarde, {nome}! 🌤️ Já conferiu as contas do dia?
+Boa tarde, {nome}! Hora de dar uma olhada nos vencimentos 👀
+Boa tarde! Respira, tá quase no fim do dia 😌
+Boa tarde, {nome}! Alguma conta pra quitar hoje? 💸
+
+[boanoite]
+Boa noite, {nome}! 🌙 Já conferiu as contas de amanhã?
+Boa noite, {nome}! Hora de descansar, as contas estão anotadas 😴
+Boa noite! Que tal fechar o dia com tudo em ordem? ✨
+Boa noite, {nome}! Amanhã tem conta vencendo? Vale conferir 👀
+
+[madrugada]
+Ainda acordado, {nome}? 🌌 Que tal descansar? As contas esperam até amanhã.
+Madrugada é pra dormir, {nome}! 😴 Amanhã a gente vê as contas.
+Coruja! 🦉 Dormir bem também ajuda o bolso, {nome}.
+
+# Tem dívida atrasada 😢
+[atrasado]
+Tem conta atrasada... bora resolver hoje? 🚨
+Atraso dá juros. Vamos negociar? 🤝
+Uma conta atrasada de cada vez, você consegue!
+Que tal pagar a mais antiga primeiro?
+Sem pânico: é só começar por uma 💙
+Ligar pra negociar costuma dar desconto!
+
+# Nenhuma dívida no mês 😄
+[vazio]
+Mês livre de dívidas! Aproveita 🎉
+Sem contas esse mês. Que sensação boa!
+Zero dívidas: hora de guardar um pouco 🐷
+Respira, o mês está tranquilo 😌
+
+# Tudo pago 😎
+[pago]
+Tudo pago! Você é demais 😎
+Missão cumprida: nenhuma pendência!
+Hoje o dia é de descanso 🛋️
+Contas em dia, cabeça tranquila ✨
+Pode comemorar, mereceu! 🎊
+
+# Dívidas leves 😊
+[suave]
+Dívidas leves, vida leve 😊
+Seu orçamento está respirando bem.
+Faltam {pendente} para zerar o mês!
+Tá indo muito bem, continua assim!
+
+# Dívidas medianas 😐
+[medio]
+Mês pede atenção, mas dá pra controlar 👀
+Segura os gastos extras por enquanto.
+Ainda faltam {pendente} pra pagar.
+Vale revisar o que dá pra cortar ✂️
+
+# Dívidas altas 😟
+[alto]
+Mês pesado, mas você aguenta 💪
+Prioriza as contas essenciais primeiro.
+Dá pra renegociar alguma parcela?
+Faltam {pendente}. Um passo de cada vez.
+
+# Sem salário cadastrado: vencendo hoje / em breve / tranquilo
+[hoje]
+Tem conta vencendo hoje! ⏰
+Não esquece de pagar a de hoje!
+[breve]
+Tem conta chegando, fica de olho 👀
+Já separou o dinheiro das próximas?
+[tranquilo]
+Tudo tranquilo por enquanto 😊
+Cadastre seu salário para eu te ajudar melhor 💰
+
+# Aba "A receber" (🤝)
+[receber]
+Quem te deve? Hora de lembrar com carinho 🤝
+Cobrar com educação também funciona!
+Use o botão de compartilhar para enviar um lembrete 📲
+Dinheiro a receber é dinheiro que volta pra você!
+
+# ---------------- FERIADOS (só aparecem no mês certo) ----------------
+[natal]
+Ho ho ho! Vamos organizar as contas de fim de ano? 🎅
+Presente bom é conta em dia 🎁
+Cuidado com os gastos de Natal e ceia! 🎄
+Neve lá fora, orçamento sob controle ☃️
+O 13º vem aí: já pensou em quitar dívidas? 💰
+
+[halloween]
+Buuu! Dívida atrasada assusta mais que fantasma 👻
+Doce ou travessura? Pague as contas e fique tranquilo 🎃
+Nada de terror no orçamento, só diversão 🦇
+Que as contas não te assombrem este mês 🧛
+
+[anonovo]
+Ano novo, contas organizadas! 🎆
+Que tal uma meta financeira para o ano? 🥂
+Começar o ano em dia é o melhor presente.
+
+[carnaval]
+Pode curtir o Carnaval, mas deixa as contas em dia! 🎭
+Folia sim, desorganização não 🥳
+
+[pascoa]
+Ovos de Páscoa e contas em dia, combinação perfeita 🐰
+Páscoa é renovação: que tal renegociar algo? 🐣
+
+[junina]
+Arraiá bom é com as contas em dia! 🌽
+Quentão sim, juros não 🔥
+
+# ---------------- POR PERSONAGEM (só quando aquele emoji está em uso) ----------------
+[classico]
+Emoji clássico, finanças clássicas: conta paga, vida em paz 😊
+Quem nunca? Anota tudo que fica fácil!
+
+[gato]
+Miau! Conta atrasada me deixa de pelo arrepiado 🐱
+Vou deitar no sol, mas só depois de conferir os vencimentos 😸
+Gatos caem de pé. Seu orçamento também vai cair! 🐾
+
+[cachorro]
+Au au! Bora pagar essa conta e passear depois? 🐶
+Fiel às suas contas: eu lembro de todas! 🦴
+Abanando o rabo porque você está no controle! 🐕
+
+[sapo]
+Croac! Pula uma conta de cada vez 🐸
+Sapo não pula o vencimento, né? 😉
+Lagoa tranquila, orçamento tranquilo 🌿
+
+[galinha]
+Có có có! Sem ovo de ouro, só planilha organizada 🐔
+Galinha que cuida do ninho cuida das contas também 🥚
+Cocoricó! Hoje é dia de pagar em dia ⏰
+
+[moai]
+Moai não se abala... nem com juros 🗿
+Pedra no sapato é conta atrasada. Vamos tirar?
+Estoico com o orçamento. Imóvel, firme, pontual.
+
+[coco]
+Nada de papo furado: contas em dia, ok? 💩
+Não deixe suas contas virarem... isso aqui 😅
+Fedor de conta atrasada é pior que o meu!
+
+[fantasma]
+Buuu! Só assombro conta atrasada 👻
+Nem fantasma gosta de juros...
+Flutuando por aqui para lembrar dos vencimentos 🕯️
+
+[et]
+Em outros planetas também se paga as contas 👽
+Mandei seu orçamento pra análise intergaláctica: tá ótimo!
+ET quer ligar pro banco pra negociar 📞
+
+[abobora]
+Uma abóbora bem organizada vale por duas 🎃
+Cabeça de abóbora, finanças de gênio!
+Bora colher pagamentos em dia? 🍂
+
+[bebe]
+Gugu dadá! Conta em dia, neném feliz 👶
+Até eu já sei: pagar no vencimento é o caminho!
+Fraldas custam caro, vamos economizar? 🍼
+
+[noel]
+Ho ho ho! Quem paga em dia ganha presente 🎅
+O Papai Noel também confere a lista de gastos duas vezes!
+Hoje o presente é um orçamento organizado 🎁
+
+[lua]
+Lua nova, contas novas, começo novo 🌚
+De noite eu fico de olho nos vencimentos 🌙
+Até a maré do orçamento sobe e desce. Vamos equilibrar!
+
+[robo]
+Bip bop! Contas processadas com sucesso 🤖
+Calculando... seu orçamento está dentro do esperado!
+Alerta: vencimento detectado. Pagar? [S/N]
+
+[esqueleto]
+Só os ossos do ofício! Conta paga é conta que não me assombra 💀
+Pago em dia, descanso em paz 🪦
+Sem dívida nenhuma, só esqueleto no armário... e o meu é de brinquedo 🦴
+Vencimento chegando: não vá virar esqueleto de tanto esperar!

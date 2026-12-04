@@ -1,0 +1,42 @@
+PASTA DOS EMOJIS  -  troque qualquer imagem e o app muda sozinho (sem atualizar o app)
+====================================================================================
+
+COMO TROCAR UM EMOJI
+1. Crie a sua imagem PNG (quadrada, de preferência 512 x 512, com fundo transparente).
+2. No GitHub, abra a pasta do personagem, clique em "Add file > Upload files" e envie a imagem
+   COM O MESMO NOME do arquivo que você quer trocar (ex.: gato/suave.png). Ela substitui a antiga.
+3. Pronto. Na próxima vez que abrir o app (pode levar uns 5 a 10 minutos para o GitHub liberar), o emoji novo aparece.
+
+COMO VOLTAR AO EMOJI ORIGINAL
+Apague o arquivo no GitHub. Sem o arquivo, o app usa o desenho que já vem dentro dele.
+
+IMPORTANTE
+- Não mude o nome dos arquivos nem das pastas.
+- A imagem tem que ser QUADRADA (se não for, o app estica).
+- Rostos: o desenho deve ocupar quase a imagem inteira (é assim que as imagens que já estão aqui foram feitas).
+
+--------------------------------------------------------------------------------------
+OS PERSONAGENS (uma pasta para cada um)
+  classico = carinha normal (a que todo mundo tem)     gato = Gatinho        cachorro = Cachorrinho
+  sapo = Sapo   galinha = Galinha   moai = Moai   coco = Cocozinho   fantasma = Fantasminha
+  et = ET   abobora = Abóbora   bebe = Bebê   noel = Papai Noel   lua = Lua   robo = Robô
+
+OS 6 HUMORES (um arquivo para cada, dentro da pasta do personagem)
+  vazio.png     = mês sem nenhuma dívida                  😄
+  pago.png      = tudo pago                                😎
+  suave.png     = dívidas leves / tranquilas               😊   (é também a imagem que aparece na Lojinha)
+  medio.png     = dívidas medianas / vencendo em breve     😐
+  alto.png      = dívidas altas / vencendo hoje            😟
+  atrasado.png  = tem dívida atrasada                      😢
+
+--------------------------------------------------------------------------------------
+AS FANTASIAS DE FESTA (pasta "festas")
+Elas são chapéus e enfeites que ficam POR CIMA do rosto, só no mês da festa. Cada uma é uma imagem transparente
+maior que o rosto (sobra espaço em volta para o chapéu). Dentro de "festas" há uma pasta por festa:
+  anonovo (janeiro)   carnaval (fevereiro)   pascoa (abril)   junina (junho)   halloween (outubro)   natal (novembro e dezembro)
+Dentro de cada uma, um arquivo por personagem: festas/natal/gato.png, festas/natal/robo.png, etc.
+Na festa junina existe também  nome_vazio.png  (ex.: festas/junina/gato_vazio.png), usada quando o mês não tem dívidas.
+
+Se você trocar o rosto por um desenho seu e quiser que NÃO apareça chapéu, troque o arquivo da fantasia por uma imagem
+transparente: o arquivo "transparente.png" (aqui na pasta emojis) já é uma. Baixe-o e envie de novo com o nome da fantasia.
+(Se você apenas APAGAR o arquivo da fantasia, o app volta a usar o chapéu original dele.)

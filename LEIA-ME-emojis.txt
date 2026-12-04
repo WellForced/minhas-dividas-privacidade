@@ -1,0 +1,40 @@
+PASTA DOS EMOJIS  -  troque qualquer emoji e o app muda sozinho (sem atualizar o app)
+=====================================================================================
+
+Esta pasta começa VAZIA de propósito (só este arquivo). Sem nenhuma imagem aqui, o app usa:
+  - o emoji do próprio sistema (😄😊😐😟😢😎) com o chapéu da festa por cima  -> é o "padrão"
+  - os personagens 3D da Loja, que já vêm dentro do app
+Você só coloca aqui o que quiser TROCAR. Apagou a imagem? Volta ao original.
+
+COMO TROCAR
+1. Faça uma imagem PNG QUADRADA (512 x 512), com fundo transparente.
+2. No GitHub, entre na pasta certa (se ela não existir, crie digitando o nome da pasta no nome do arquivo,
+   ex.: padrao/suave.png), clique em "Add file > Upload files" e envie a imagem com EXATAMENTE o nome pedido.
+3. Na próxima abertura do app (pode levar 5 a 10 minutos para o GitHub liberar), o emoji novo aparece.
+
+ONDE COLOCAR  (tudo em letras minúsculas, sem acento)
+  padrao/<humor>.png                 troca o emoji padrão do sistema (o app ainda põe o chapéu da festa por cima)
+  <festa>/padrao/<humor>.png         emoji padrão JÁ PRONTO com o traje da festa (vale sozinho; o app não põe chapéu)
+  <personagem>/<humor>.png           troca um personagem 3D da Loja
+  <festa>/<personagem>/<humor>.png   personagem 3D já pronto com o traje da festa
+
+  Exemplos:  padrao/atrasado.png     natal/padrao/suave.png     gato/pago.png     halloween/robo/alto.png
+
+OS 6 HUMORES
+  vazio     = mês sem nenhuma dívida        😄
+  pago      = tudo pago                      😎
+  suave     = dívidas leves / tranquilas     😊
+  medio     = dívidas medianas / em breve    😐
+  alto      = dívidas altas / vencendo hoje  😟
+  atrasado  = tem dívida atrasada            😢
+
+AS FESTAS
+  anonovo (janeiro)  carnaval (fevereiro)  pascoa (abril)  junina (junho)  halloween (outubro)  natal (novembro e dezembro)
+
+OS PERSONAGENS 3D (Loja)
+  gato  cachorro  sapo  galinha  moai  coco  fantasma  esqueleto  et  abobora  bebe  noel  lua  robo
+
+DICAS
+- A imagem ocupa o quadrado inteiro onde o emoji aparece (um pouco maior que o emoji do sistema): deixe uma folguinha nas bordas.
+- Imagem "pronta com traje" = desenhe o chapéu/enfeite junto com o rosto, na mesma imagem.
+- Para os 3D, o arquivo MODELOS-emojis-3D.zip (entregue antes) tem as imagens originais de cada personagem para usar de base.
